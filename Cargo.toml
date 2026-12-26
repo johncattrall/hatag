@@ -5,11 +5,11 @@ edition = "2021"
 description = "HAtag: tag export and diagnostics for Home Assistant"
 
 [dependencies]
-rustpush = { git = "https://github.com/johncattrall/rustpush.git", rev = "48afd8a3a7319a2efd10e1f708e525deb2886013", default-features = false, features = ["remote-anisette-v3"] }
-omnisette = { git = "https://github.com/johncattrall/rustpush.git", rev = "48afd8a3a7319a2efd10e1f708e525deb2886013" }
-icloud_auth = { git = "https://github.com/johncattrall/rustpush.git", rev = "48afd8a3a7319a2efd10e1f708e525deb2886013", default-features = false, features = ["remote-anisette-v3"] }
-keystore = { git = "https://github.com/johncattrall/rustpush.git", rev = "48afd8a3a7319a2efd10e1f708e525deb2886013" }
-cloudkit-proto = { git = "https://github.com/johncattrall/rustpush.git", rev = "48afd8a3a7319a2efd10e1f708e525deb2886013" }
+rustpush = { git = "https://github.com/johncattrall/rustpush.git", rev = "937dc64664303a7ad64b5ff2e2777ee9db56230a", default-features = false, features = ["remote-anisette-v3"] }
+omnisette = { git = "https://github.com/johncattrall/rustpush.git", rev = "937dc64664303a7ad64b5ff2e2777ee9db56230a" }
+icloud_auth = { git = "https://github.com/johncattrall/rustpush.git", rev = "937dc64664303a7ad64b5ff2e2777ee9db56230a", default-features = false, features = ["remote-anisette-v3"] }
+keystore = { git = "https://github.com/johncattrall/rustpush.git", rev = "937dc64664303a7ad64b5ff2e2777ee9db56230a" }
+cloudkit-proto = { git = "https://github.com/johncattrall/rustpush.git", rev = "937dc64664303a7ad64b5ff2e2777ee9db56230a" }
 tokio = { version = "1", features = ["full"] }
 plist = "1.7.0"
 sha2 = "0.10.8"
