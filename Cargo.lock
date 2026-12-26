@@ -432,7 +432,7 @@ checksum = "1c133bc6a41be0d194c306b5506d15e6feeea7b1d6604bd3f8310dfb2ca96486"
 [[package]]
 name = "cloudkit-derive"
 version = "0.1.0"
-source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
+source = "git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a#937dc64664303a7ad64b5ff2e2777ee9db56230a"
 dependencies = [
  "cloudkit-proto",
  "deluxe",
@@ -444,7 +444,7 @@ dependencies = [
 [[package]]
 name = "cloudkit-proto"
 version = "0.1.0"
-source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
+source = "git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a#937dc64664303a7ad64b5ff2e2777ee9db56230a"
 dependencies = [
  "base64 0.21.7",
  "disjoint_impls",
@@ -1414,7 +1414,7 @@ dependencies = [
 [[package]]
 name = "icloud_auth"
 version = "0.1.0"
-source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
+source = "git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a#937dc64664303a7ad64b5ff2e2777ee9db56230a"
 dependencies = [
  "aes",
  "base64 0.13.1",
@@ -1684,7 +1684,7 @@ dependencies = [
 [[package]]
 name = "keystore"
 version = "0.1.0"
-source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
+source = "git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a#937dc64664303a7ad64b5ff2e2777ee9db56230a"
 dependencies = [
  "aes-gcm",
  "openssl",
@@ -2059,7 +2059,7 @@ dependencies = [
 [[package]]
 name = "omnisette"
 version = "0.1.0"
-source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
+source = "git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a#937dc64664303a7ad64b5ff2e2777ee9db56230a"
 dependencies = [
  "android-loader",
  "anyhow",
@@ -2791,7 +2791,7 @@ dependencies = [
 [[package]]
 name = "rustpush"
 version = "0.1.0"
-source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
+source = "git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a#937dc64664303a7ad64b5ff2e2777ee9db56230a"
 dependencies = [
  "aes",
  "aes-gcm",
@@ -3106,7 +3106,7 @@ dependencies = [
 [[package]]
 name = "srp"
 version = "0.6.0"
-source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
+source = "git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a#937dc64664303a7ad64b5ff2e2777ee9db56230a"
 dependencies = [
  "base64 0.21.7",
  "digest",
