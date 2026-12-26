@@ -434,7 +434,7 @@ name = "cloudkit-derive"
 version = "0.1.0"
 source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
 dependencies = [
- "cloudkit-proto",
+ "cloudkit-proto 0.1.0 (git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013)",
  "deluxe",
  "proc-macro2",
  "quote",
@@ -445,6 +445,19 @@ dependencies = [
 name = "cloudkit-proto"
 version = "0.1.0"
 source = "git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013#48afd8a3a7319a2efd10e1f708e525deb2886013"
+dependencies = [
+ "base64 0.21.7",
+ "disjoint_impls",
+ "plist",
+ "prost",
+ "prost-build",
+ "serde",
+]
+
+[[package]]
+name = "cloudkit-proto"
+version = "0.1.0"
+source = "git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a#937dc64664303a7ad64b5ff2e2777ee9db56230a"
 dependencies = [
  "base64 0.21.7",
  "disjoint_impls",
@@ -1231,7 +1244,7 @@ dependencies = [
  "async-trait",
  "chrono",
  "clap",
- "cloudkit-proto",
+ "cloudkit-proto 0.1.0 (git+https://github.com/johncattrall/rustpush.git?rev=937dc64664303a7ad64b5ff2e2777ee9db56230a)",
  "dirs",
  "icloud_auth",
  "keystore",
@@ -2803,7 +2816,7 @@ dependencies = [
  "bitflags 2.13.2",
  "chrono",
  "cloudkit-derive",
- "cloudkit-proto",
+ "cloudkit-proto 0.1.0 (git+https://github.com/johncattrall/rustpush.git?rev=48afd8a3a7319a2efd10e1f708e525deb2886013)",
  "ctr",
  "deku",
  "flume",
